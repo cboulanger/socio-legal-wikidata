@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24",
+  "generatedAt": "2026-12-11",
   "associations": [
     {
       "qid": "Q141260161",
@@ -361,7 +361,7 @@
       "names": [
         "Dutch-Flemish Law and Society Association"
       ],
-      "countryCode": null,
+      "countryCode": "NL",
       "countryLabel": "Netherlands",
       "operatingAreaQid": null,
       "seatQid": null,
@@ -395,7 +395,7 @@
       "names": [
         "European Society for Empirical Legal Studies"
       ],
-      "countryCode": null,
+      "countryCode": "NL",
       "countryLabel": "Netherlands",
       "operatingAreaQid": null,
       "seatQid": null,
@@ -750,12 +750,12 @@
       "leadCoord": null,
       "journal": null,
       "lastEdit": {
-        "revid": 2550923929,
-        "user": "Panyasan",
+        "revid": 2580682019,
+        "user": "NGOgo",
         "anon": false,
         "userHidden": false,
-        "timestamp": "2026-09-29T16:32:24Z",
-        "comment": "/* wbremoveclaims-remove:1| */ [[Property:P101]]: [[Q2734663]], #quickstatements; #temporary_batch_1790699525268"
+        "timestamp": "2026-12-10T20:32:09Z",
+        "comment": "/* wbeditentity-update:0| */ QuickStatements 3.0 [[:toollabs:qs-dev/batch/84288|batch #84288]]: us-ngo-2025 I"
       }
     },
     {
@@ -799,7 +799,7 @@
       "names": [
         "Netherlands Academy for Empirical Legal Studies"
       ],
-      "countryCode": null,
+      "countryCode": "NL",
       "countryLabel": "Netherlands",
       "operatingAreaQid": null,
       "seatQid": null,
